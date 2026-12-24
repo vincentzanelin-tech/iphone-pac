@@ -5,7 +5,7 @@ function FindProxyForURL(url, host) {
   for (var i = 0; i < domains.length; i++) {
     var d = domains[i];
     if (host === d || host.slice(-(d.length + 1)) === "." + d) {
-      return "PROXY 192.168.0.103:7897; DIRECT";
+      return "PROXY 192.168.1.102:7897; DIRECT";
     }
   }
   return "DIRECT";
